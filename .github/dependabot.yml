@@ -1,5 +1,7 @@
 # Monthly version updates, grouped into one pull request per ecosystem, and
-# never for a release younger than 14 days, the project's cooldown.
+# never for a release younger than 14 days, the project's cooldown. Python's
+# major updates come apart, so that one of them does not hold back the minor
+# and patch ones, which merge on their own (dependabot-auto-merge.yml).
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -23,6 +25,7 @@ updates:
     groups:
       python:
         patterns: ["*"]
+        update-types: [minor, patch]
     commit-message:
       prefix: build
       include: scope
